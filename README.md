@@ -1,6 +1,6 @@
 <img width="100%" height="100px" src="https://aislian.org/tiling.gif" alt="header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&duration=3500&pause=500&color=4A7058&width=500&lines=¡Hola!+Soy+Santiago+Ospina;Desarrollador+Full-Stack+Junior" alt="Hola, soy Santiago Ospina, desarrollador full-stack junior"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=25&duration=3500&pause=500&color=4A7058&width=500&lines=%C2%A1Hola%21+Soy+Santiago+Ospina;Desarrollador+Full-Stack+Junior" alt="Hola, soy Santiago Ospina"/>
 
 ## 👨‍💻 Sobre mí
 
