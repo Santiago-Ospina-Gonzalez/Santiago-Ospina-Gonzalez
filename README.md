@@ -6,6 +6,7 @@
 
 - 🎓 Estudiante de Ingeniería de Sistemas en la UCEVA
 - 📍 Buga, Valle del Cauca, Colombia
+- 🤝 Scrum Master en la mayoría de mis proyectos universitarios en equipo
 - 🔎 Busco mi primera oportunidad como desarrollador junior o practicante
 - 🔗 [Portafolio](https://santiago-ospina-gonzalez.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/santiago-ospina-321359244/) · [Correo](mailto:santyospina155@gmail.com)
 
@@ -30,6 +31,7 @@
 ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Jira](https://img.shields.io/badge/-Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ## 🚀 Proyectos principales
 
@@ -38,5 +40,9 @@
 | **[EnHorario](https://github.com/ProyectoEnHorario)** | App de tiempos de espera y turnos (en equipo) | Flutter · Spring Boot · PostgreSQL |
 | **[Chatbot en español](https://github.com/Santiago-Ospina-Gonzalez/ChatBot)** | Gestiona correo y calendario | Python · spaCy · NLTK |
 | **[OvaHub](https://github.com/Santiago-Ospina-Gonzalez/ova-hub)** | Objetos virtuales de aprendizaje | Angular · TypeScript |
+
+## 📊 Métricas
+
+![Métricas de GitHub](github-metrics.svg)
 
 <img width="100%" height="100px" src="https://aislian.org/tiling.gif" alt="footer"/>
