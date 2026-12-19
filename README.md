@@ -6,7 +6,6 @@
 
 - 🎓 Estudiante de Ingeniería de Sistemas en la UCEVA
 - 📍 Buga, Valle del Cauca, Colombia
-- 🤝 Scrum Master en la mayoría de mis proyectos universitarios en equipo
 - 🔎 Busco mi primera oportunidad como desarrollador junior o practicante
 - 🔗 [Portafolio](https://santiago-ospina-gonzalez.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/santiago-ospina-321359244/) · [Correo](mailto:santyospina155@gmail.com)
 
